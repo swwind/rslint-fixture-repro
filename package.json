@@ -1,0 +1,9 @@
+{
+  "name": "rslint-ambient-scan-repro",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@rslint/core": "^0.6.3",
+    "eslint-plugin-unicorn": "^68.0.0"
+  }
+}
